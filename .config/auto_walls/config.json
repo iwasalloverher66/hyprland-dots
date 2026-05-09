@@ -1,0 +1,12 @@
+{
+    "interval": 30, 
+    "wallpapers_dir": "/home/tears666/wals/", 
+    "wallpapers_cli": "awww img <picture>", 
+    "keyboard_cli": "asusctl aura effect static -c <color>", 
+    "keyboard_transition_cli": "asusctl aura effect breathe --colour <prev> --colour2 <color> --speed high", 
+    "transition_duration": 1.1, 
+    "change_backlight": false, 
+    "notify": true, 
+    "backlight_transition": true, 
+    "rofi_theme": "~/.config/rofi/themes/wallpapers.rasi"
+}
