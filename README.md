@@ -2,25 +2,60 @@
 
 Personal dotfiles for Hyprland. The Hyprland config is written in **Lua** (the `hl.*` API) and split into modules.
 
+## Screenshots
+
 ### Desktop
 
-![Desktop](assets/screenshots/desktop.png)
+<p align="center">
+  <img src="assets/screenshots/desktop.png" alt="Desktop" width="100%">
+</p>
 
 ### Waybar
 
-![Waybar](assets/screenshots/waybar-light.png) | ![Waybar](assets/screenshots/waybar-dark.png)
+<p align="center">
+  <img src="assets/screenshots/waybar-dark.png" alt="Waybar dark" width="100%"><br>
+  <img src="assets/screenshots/waybar-light.png" alt="Waybar light" width="100%">
+</p>
 
-### SwayNC (notification center)
+### SwayNC
 
-![SwayNC](assets/screenshots/swaync-dark.png) | ![SwayNC](assets/screenshots/swaync-light.png)
+<table>
+  <tr>
+    <td width="30%" align="center"><img src="assets/screenshots/swaync-dark.png" alt="SwayNC dark"><br><sub>Dark</sub></td>
+    <td width="30%" align="center"><img src="assets/screenshots/swaync-light.png" alt="SwayNC light"><br><sub>Light</sub></td>
+    <td width="40%" valign="middle">
+      <b>Notification center</b><br><br>
+      Slides in from the right edge (layer rule on <code>swaync-control-center</code>) and follows the dark/light theme.
+    </td>
+  </tr>
+</table>
 
 ### Rofi
 
-| Launcher |
-![Launcher](assets/screenshots/rofi-light.png) | ![Launcher](assets/screenshots/rofi-dark.png)
+<table>
+  <tr>
+    <td width="40%" valign="middle">
+      <b>Launcher &amp; clipboard</b><br><br>
+      Application launcher (<code>Super + R</code>) and clipboard manager. Pressing the key again closes the menu.
+    </td>
+    <td width="20%" align="center"><img src="assets/screenshots/rofi-dark.png" alt="Rofi dark"><br><sub>Dark</sub></td>
+    <td width="20%" align="center"><img src="assets/screenshots/rofi-light.png" alt="Rofi light"><br><sub>Light</sub></td>
+    <td width="20%" align="center"><img src="assets/screenshots/rofi-clipboard.png" alt="Rofi clipboard"><br><sub>Clipboard</sub></td>
+  </tr>
+</table>
 
-| Wallpaper picker |
-[Wallpapers](assets/screenshots/picker-light.png) | [Wallpapers](assets/screenshots/picker-dark.png)
+### Wallpaper picker
+
+<table>
+  <tr>
+    <td width="30%" align="center"><img src="assets/screenshots/picker-dark.png" alt="Picker dark"><br><sub>Dark</sub></td>
+    <td width="30%" align="center"><img src="assets/screenshots/picker-light.png" alt="Picker light"><br><sub>Light</sub></td>
+    <td width="40%" valign="middle">
+      <b>Wallpaper picker</b><br><br>
+      Rofi-based picker (<code>Super + T</code>) powered by <code>auto_walls</code>.
+    </td>
+  </tr>
+</table>
 
 ## Structure
 
