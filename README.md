@@ -1,6 +1,6 @@
 # hyprland-dots
 
-Personal dotfiles for Hyprland. The Hyprland config is written in **Lua** (the `hl.*` API) and split into modules.
+Personal dotfiles for Hyprland. https://github.com/cebem1nt/dotfiles - pay respect
 
 ## Screenshots
 
