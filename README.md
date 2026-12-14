@@ -1,6 +1,6 @@
 # hyprland-dots
 
-Personal dotfiles for Hyprland. https://github.com/cebem1nt/dotfiles - pay respect
+Personal dotfiles for Hyprland. https://github.com/cebem1nt/dotfiles - paying respect
 
 ## Screenshots
 
